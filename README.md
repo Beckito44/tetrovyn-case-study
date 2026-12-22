@@ -31,7 +31,7 @@ WHOOP knows how I slept. A lifting app knows what I benched. A food app knows wh
 ## How it's built
 
 ```mermaid
-flowchart LR
+flowchart TD
     W[WHOOP API] --> S[Vercel functions]
     P[Phone and laptop] <--> D[Supabase]
     P --> S
